@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import numpy as np
  
-st.title('Uber pickups in NYC by Chotepipat')
+st.title('Uber pickups in NYC by Chotepipat hahahaha')
  
 DATE_COLUMN = 'date/time'
 DATA_URL = ('https://s3-us-west-2.amazonaws.com/'
@@ -43,4 +43,5 @@ st.subheader(f'Map of all pickups at {hour_to_filter}:00')
 st.map(filtered_data)
 
 #Filter results with a slider
+
 #hour_to_filter = st.slider('hour', 0, 23, 17)  # min: 0h, max: 23h, default: 17h
